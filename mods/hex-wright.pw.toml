@@ -1,13 +1,13 @@
 name = "Hex Wright"
-filename = "hexwright-2.1.1.jar"
+filename = "hexwright-2.1.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/DXkdjl8n/versions/2co9Jyci/hexwright-2.1.1.jar"
+url = "https://cdn.modrinth.com/data/DXkdjl8n/versions/9aQYz6wc/hexwright-2.1.2.jar"
 hash-format = "sha512"
-hash = "522fea7abfef5dbb8ae5bb0abd113c78d932937c9fc62497db0bd32674854beb362bfc496ac0e86ef1d1dc14260e0672daf891ec53418fd16c4fd8cb4648e0ca"
+hash = "d8fd2f58aa34f12d0b31ae81da6f26c131725ca3ab1a8446a4456b8802117f94884267ebabd8dd10619bc607b310b32b1d8b781c6b58e7a216a356a6ce5864dc"
 
 [update]
 [update.modrinth]
 mod-id = "DXkdjl8n"
-version = "2co9Jyci"
+version = "9aQYz6wc"
