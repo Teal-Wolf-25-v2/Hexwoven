@@ -1,13 +1,13 @@
 name = "MapSyncer-for-XaeroWorldmap"
-filename = "mapsyncer-1.0.3-fabric-1.20.1.jar"
+filename = "mapsyncer-1.0.5-fabric-1.20.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/AW5A8Q2T/versions/pEx7Onlg/mapsyncer-1.0.3-fabric-1.20.1.jar"
+url = "https://cdn.modrinth.com/data/AW5A8Q2T/versions/aTUUAdUg/mapsyncer-1.0.5-fabric-1.20.jar"
 hash-format = "sha512"
-hash = "5b6dfb67db262cada3b44193e2288518dc9d4fd79b1b515aeda3ebbab4f5d9dd1524419bd6cba4d1e39a89abaa7632684465016e7ad06fd45b6937e447421344"
+hash = "d54876be4f19188cf2694c58d8bf5c68c24bca982228bb1abca34642f40c2b9350a3f6d9195c9f799450183253a38f69e6e1d54287a06ed233c4e91709824b69"
 
 [update]
 [update.modrinth]
 mod-id = "AW5A8Q2T"
-version = "pEx7Onlg"
+version = "aTUUAdUg"
