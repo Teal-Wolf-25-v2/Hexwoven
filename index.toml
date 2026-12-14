@@ -474,6 +474,10 @@ hash = "cb85864ff2d3936a5ab4f7e7ccf763dbda0153412ba52c95a63b29677a012aaf"
 metafile = true
 
 [[files]]
+file = "mods/infinite_hyperdye-0.1.0.jar"
+hash = "e0104d528370dc70f9d6377c6afffa9d383ebc719d35bb7820ac5a1f48a061e2"
+
+[[files]]
 file = "mods/inline.pw.toml"
 hash = "77705ea58913cad0baa1964f8ba1a37b2fdf640b955a70f4bc1ad985cdd14a5f"
 metafile = true
