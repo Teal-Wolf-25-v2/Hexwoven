@@ -362,7 +362,7 @@ metafile = true
 
 [[files]]
 file = "mods/hex-wright.pw.toml"
-hash = "9a69ab17ea4194821ed2593654d42f8840f7f97ea8f1ce127bd181b533d7ecc3"
+hash = "3812ba3d70319eef1613ed70e0be665298f2745360766da9f27d6abc69385807"
 metafile = true
 
 [[files]]
