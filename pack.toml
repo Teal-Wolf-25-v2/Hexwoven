@@ -1,12 +1,12 @@
 name = "Hexwoven"
 author = "Weavers of Hexes"
-version = "6.7.2"
+version = "6.7.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2fa8faefc50ecede7c8d38793169380b8c8b45a5bd184aa4f3bb53cffab9cc17"
+hash = "6236c9fefce2875629cabfda275aee0775004d80c99df927d152454ece930e0c"
 
 [versions]
 fabric = "0.20.1"

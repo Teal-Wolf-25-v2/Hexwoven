@@ -362,7 +362,7 @@ metafile = true
 
 [[files]]
 file = "mods/hex-wright.pw.toml"
-hash = "3812ba3d70319eef1613ed70e0be665298f2745360766da9f27d6abc69385807"
+hash = "11d955c840fabf35434ee29eb4fdc1e20389f85e584a805a7892745bcdc7cf30"
 metafile = true
 
 [[files]]
@@ -405,7 +405,7 @@ hash = "1fc2f62878be4f6fa4765e20d186986f4948670e1a04aaabbf8844a4d03b4080"
 
 [[files]]
 file = "mods/hexintent.pw.toml"
-hash = "82b49807bf73f4dd62a763bcfdaa9ac9fc86bc149dd846aac83ef2629cf0babb"
+hash = "6ef1600c43fbde32060041c48f89daf4d33ca27cd5bab57806e298399c6483f9"
 metafile = true
 
 [[files]]
