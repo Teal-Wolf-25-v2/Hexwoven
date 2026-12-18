@@ -1,13 +1,13 @@
 name = "HexIntent"
-filename = "manifestation-3.0.1.jar"
+filename = "manifestation-3.0.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4G64Rm66/versions/9XE3Z4VI/manifestation-3.0.1.jar"
+url = "https://cdn.modrinth.com/data/4G64Rm66/versions/qscQc6JE/manifestation-3.0.2.jar"
 hash-format = "sha512"
-hash = "1730eb305f24b2103f77759cc2adae402c1660d9f27003d63f847c3846ae77ade23c4f62f61a84a18d286344a479f2adc5c85b3f2a2594ce1a0fc46a5719df3e"
+hash = "6da21517630e72aafcb172ab36033ce05e2128131cb99cc55ffbf145509f33f4dd096ef8376e71de7c830afe67360f6cf5f911069ed810b2ad18822aaf730ff5"
 
 [update]
 [update.modrinth]
 mod-id = "4G64Rm66"
-version = "9XE3Z4VI"
+version = "qscQc6JE"
